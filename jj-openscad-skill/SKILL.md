@@ -1,5 +1,5 @@
 ---
-name: openscad
+name: jj-openscad-skill
 description: >
   Generate OpenSCAD code for 3D CAD modeling. Use when the user asks to create,
   modify, or reason about OpenSCAD (.scad) files, 3D models, parametric designs,
@@ -8,6 +8,8 @@ description: >
   operations, list comprehensions, modules, functions, and advanced patterns.
   Also use for questions about OpenSCAD syntax, best practices, or parametric
   design patterns.
+license: MIT
+allowed-tools: file-read
 ---
 
 # OpenSCAD Code Generation Skill
